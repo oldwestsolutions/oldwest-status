@@ -1,0 +1,28 @@
+{
+  "name": "@oldwest/oldwest-status",
+  "version": "0.1.0",
+  "description": "OldWest public status page and incident communication",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/oldwest/oldwest-status.git"
+  },
+  "homepage": "https://github.com/oldwest/oldwest-status#readme",
+  "bugs": {
+    "url": "https://github.com/oldwest/oldwest-status/issues"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx watch src/index.ts",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": ["oldwest", "open-source", "community"]
+}
